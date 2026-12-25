@@ -55,6 +55,12 @@
       "source": "饭太硬"
     },
     {
+      "name": "Kimentanm2线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "潇洒"
+    },
+    {
       "name": "superiptv",
       "url": "http://127.0.0.1:5266/iptv.m3u",
       "ua": "",
